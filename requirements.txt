@@ -1,0 +1,8 @@
+# Core, simulation, visualization, and test dependencies.
+# Physical robot scripts also require the configured LeRobot environment.
+# Install this src-layout project as well as its dependencies.
+-e .
+numpy>=1.24
+matplotlib>=3.7
+mujoco>=3.0
+pytest>=8.0

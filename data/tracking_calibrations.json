@@ -1,0 +1,153 @@
+{
+  "joint_order": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll"
+  ],
+  "current_home_source": "Saved my_follower calibration: (2047 - (range_min + range_max)/2) * 360/4095. Gripper calibration is separate.",
+  "baseline_home_source": "The original baseline controller began with model q=0; its first nominal command records the baseline home offsets.",
+  "runs": {
+    "tracking_circle.csv": {
+      "home_deg": [
+        30.6813,
+        -0.4835,
+        6.4176,
+        -1.2308,
+        -0.044
+      ],
+      "reference": "baseline_zero_command"
+    },
+    "tracking_circle_comp.csv": {
+      "home_deg": [
+        -8.87912087912088,
+        2.197802197802198,
+        4.7032967032967035,
+        2.3736263736263736,
+        -0.04395604395604396
+      ],
+      "reference": "current_saved_calibration"
+    },
+    "tracking_figure8.csv": {
+      "home_deg": [
+        30.6813,
+        -0.4835,
+        6.4176,
+        -1.2308,
+        -0.044
+      ],
+      "reference": "baseline_zero_command"
+    },
+    "tracking_figure8_comp.csv": {
+      "home_deg": [
+        -8.87912087912088,
+        2.197802197802198,
+        4.7032967032967035,
+        2.3736263736263736,
+        -0.04395604395604396
+      ],
+      "reference": "current_saved_calibration"
+    },
+    "tracking_interactive_comp.csv": {
+      "home_deg": [
+        -8.87912087912088,
+        2.197802197802198,
+        4.7032967032967035,
+        2.3736263736263736,
+        -0.04395604395604396
+      ],
+      "reference": "current_saved_calibration"
+    },
+    "tracking_pick_place_comp.csv": {
+      "home_deg": [
+        -8.87912087912088,
+        2.197802197802198,
+        4.7032967032967035,
+        2.3736263736263736,
+        -0.04395604395604396
+      ],
+      "reference": "current_saved_calibration"
+    },
+    "tracking_small.csv": {
+      "home_deg": [
+        30.6813,
+        -0.4835,
+        6.4176,
+        -1.2308,
+        -0.044
+      ],
+      "reference": "baseline_zero_command"
+    },
+    "tracking_small_comp.csv": {
+      "home_deg": [
+        -8.87912087912088,
+        2.197802197802198,
+        4.7032967032967035,
+        2.3736263736263736,
+        -0.04395604395604396
+      ],
+      "reference": "current_saved_calibration"
+    },
+    "tracking_square.csv": {
+      "home_deg": [
+        30.6813,
+        -0.4835,
+        6.4176,
+        -1.2308,
+        -0.044
+      ],
+      "reference": "baseline_zero_command"
+    },
+    "tracking_square_comp.csv": {
+      "home_deg": [
+        -8.87912087912088,
+        2.197802197802198,
+        4.7032967032967035,
+        2.3736263736263736,
+        -0.04395604395604396
+      ],
+      "reference": "current_saved_calibration"
+    },
+    "tracking_star.csv": {
+      "home_deg": [
+        30.6813,
+        -0.4835,
+        6.4176,
+        -1.2308,
+        -0.044
+      ],
+      "reference": "baseline_zero_command"
+    },
+    "tracking_star_comp.csv": {
+      "home_deg": [
+        -8.87912087912088,
+        2.197802197802198,
+        4.7032967032967035,
+        2.3736263736263736,
+        -0.04395604395604396
+      ],
+      "reference": "current_saved_calibration"
+    },
+    "tracking_utu.csv": {
+      "home_deg": [
+        30.6813,
+        -0.4835,
+        6.4176,
+        -1.2308,
+        -0.044
+      ],
+      "reference": "baseline_zero_command"
+    },
+    "tracking_utu_comp.csv": {
+      "home_deg": [
+        -8.87912087912088,
+        2.197802197802198,
+        4.7032967032967035,
+        2.3736263736263736,
+        -0.04395604395604396
+      ],
+      "reference": "current_saved_calibration"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+# Python environments and packaging
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Test and tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local robot and simulator configuration
+.env
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
